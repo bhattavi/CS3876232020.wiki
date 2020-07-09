@@ -1,6 +1,6 @@
 Welcome to the CS3876232020 wiki!
 
-To use this project here are the following tables, constraints, and data you will need:
+To use the SQL project here are the following tables, constraints, and data you will need:
 
 # Table Creation and Constraints: (From Homework Assignment 3)
 
